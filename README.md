@@ -96,6 +96,15 @@ for more details on specific ones.
       use_loading_search_result_extractor: true
   ```
 
+## Compatibility
+
+| Search Extra | Ibexa CMS |
+|--------------|-----------|
+| 4.x          | 5.0       |
+| 3.2 – 3.6    | 4.6       |
+| 3.1          | 4.5       |
+| 3.0          | 4.1 – 4.4 |
+
 ## Installation
 
 To install Ibexa Search Extra first add it as a dependency to your project:
